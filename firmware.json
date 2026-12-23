@@ -338,44 +338,44 @@
           "R1IG_APP": {
             "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R1IG.APP.bin",
             "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R1IG.APP.bin",
-            "bytes": 2418304
+            "bytes": 2418288
           },
           "R1IG_FACTORY": {
             "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R1IG.FACTORY.bin",
             "url": "firmware/HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R1IG.FACTORY.bin",
-            "bytes": 2483840
+            "bytes": 2483824
           },
           "R2IG_APP": {
             "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R2IG.APP.bin",
             "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R2IG.APP.bin",
-            "bytes": 2418304
+            "bytes": 2418288
           },
           "R2IG_FACTORY": {
             "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R2IG.FACTORY.bin",
             "url": "firmware/HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R2IG.FACTORY.bin",
-            "bytes": 2483840
+            "bytes": 2483824
           }
         },
         "HeltecV4": {
           "R1IG_APP": {
             "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R1IG.APP.bin",
             "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R1IG.APP.bin",
-            "bytes": 2438128
+            "bytes": 2438112
           },
           "R1IG_FACTORY": {
             "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R1IG.FACTORY.bin",
             "url": "firmware/HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R1IG.FACTORY.bin",
-            "bytes": 2503664
+            "bytes": 2503648
           },
           "R2IG_APP": {
             "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R2IG.APP.bin",
             "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R2IG.APP.bin",
-            "bytes": 2438144
+            "bytes": 2438128
           },
           "R2IG_FACTORY": {
             "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R2IG.FACTORY.bin",
             "url": "firmware/HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R2IG.FACTORY.bin",
-            "bytes": 2503680
+            "bytes": 2503664
           }
         }
       }

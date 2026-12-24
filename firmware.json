@@ -197,185 +197,185 @@
       "estado": "Beta",
       "estable": false,
       "aviso": "El arreglo de dormir y despertar todavía no está confirmado en banco. No la pongas en un repetidor que vaya a quedarse en el monte. Las Heltec V3 y V4 no despiertan solas al recargarse la batería.",
-      "release": "https://github.com/EA2OY/NavaTasticV6/releases/tag/v6.1-beta1",
-      "fecha": "2026-12-23",
+      "release": "https://github.com/EA2OY/NavaTasticV6/releases/tag/v6.1-beta2",
+      "fecha": "2026-12-24",
       "nrf52": {
         "Faketec": {
           "R1IG_uf2": {
-            "nombre": "Faketec.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Faketec.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
+            "nombre": "Faketec.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Faketec.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
             "bytes": 1572864
           },
           "R1IG_zip": {
-            "nombre": "Faketec.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Faketec.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "bytes": 787324
+            "nombre": "Faketec.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Faketec.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "bytes": 787444
           },
           "R2IG_uf2": {
-            "nombre": "Faketec.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Faketec.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
+            "nombre": "Faketec.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Faketec.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
             "bytes": 1572864
           },
           "R2IG_zip": {
-            "nombre": "Faketec.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Faketec.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "bytes": 787340
+            "nombre": "Faketec.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Faketec.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "bytes": 787460
           }
         },
         "Heltec T114": {
           "R1IG_uf2": {
-            "nombre": "Heltec.T114.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Heltec.T114.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
+            "nombre": "Heltec.T114.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Heltec.T114.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
             "bytes": 1573888
           },
           "R1IG_zip": {
-            "nombre": "Heltec.T114.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Heltec.T114.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "bytes": 787930
+            "nombre": "Heltec.T114.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Heltec.T114.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "bytes": 788010
           },
           "R2IG_uf2": {
-            "nombre": "Heltec.T114.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Heltec.T114.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
-            "bytes": 1573888
+            "nombre": "Heltec.T114.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Heltec.T114.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
+            "bytes": 1574400
           },
           "R2IG_zip": {
-            "nombre": "Heltec.T114.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Heltec.T114.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "bytes": 787946
+            "nombre": "Heltec.T114.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Heltec.T114.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "bytes": 788026
           }
         },
         "Promicro NRF52+E22P": {
           "R1IG_uf2": {
-            "nombre": "Promicro.NRF52+E22P.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Promicro.NRF52%2BE22P.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
+            "nombre": "Promicro.NRF52+E22P.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Promicro.NRF52%2BE22P.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
             "bytes": 1572864
           },
           "R1IG_zip": {
-            "nombre": "Promicro.NRF52+E22P.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Promicro.NRF52%2BE22P.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "bytes": 787406
+            "nombre": "Promicro.NRF52+E22P.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Promicro.NRF52%2BE22P.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "bytes": 787510
           },
           "R2IG_uf2": {
-            "nombre": "Promicro.NRF52+E22P.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Promicro.NRF52%2BE22P.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
-            "bytes": 1572864
+            "nombre": "Promicro.NRF52+E22P.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Promicro.NRF52%2BE22P.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
+            "bytes": 1573376
           },
           "R2IG_zip": {
-            "nombre": "Promicro.NRF52+E22P.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Promicro.NRF52%2BE22P.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "bytes": 787422
+            "nombre": "Promicro.NRF52+E22P.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Promicro.NRF52%2BE22P.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "bytes": 787526
           }
         },
         "Seed Solar Node P1": {
           "R1IG_uf2": {
-            "nombre": "Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
-            "bytes": 1562624
+            "nombre": "Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
+            "bytes": 1563136
           },
           "R1IG_zip": {
-            "nombre": "Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "bytes": 782377
+            "nombre": "Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "bytes": 782522
           },
           "R2IG_uf2": {
-            "nombre": "Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
+            "nombre": "Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
             "bytes": 1563136
           },
           "R2IG_zip": {
-            "nombre": "Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "bytes": 782394
+            "nombre": "Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/Seed.Solar.Node.P1.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "bytes": 782538
           }
         },
         "XiaoKitI2c+E22P": {
           "R1IG_uf2": {
-            "nombre": "XiaoKitI2c+E22P.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/XiaoKitI2c%2BE22P.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
+            "nombre": "XiaoKitI2c+E22P.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/XiaoKitI2c%2BE22P.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
             "bytes": 1563136
           },
           "R1IG_zip": {
-            "nombre": "XiaoKitI2c+E22P.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/XiaoKitI2c%2BE22P.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "bytes": 782390
+            "nombre": "XiaoKitI2c+E22P.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/XiaoKitI2c%2BE22P.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "bytes": 782501
           },
           "R2IG_uf2": {
-            "nombre": "XiaoKitI2c+E22P.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/XiaoKitI2c%2BE22P.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
+            "nombre": "XiaoKitI2c+E22P.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/XiaoKitI2c%2BE22P.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
             "bytes": 1563136
           },
           "R2IG_zip": {
-            "nombre": "XiaoKitI2c+E22P.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/XiaoKitI2c%2BE22P.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "bytes": 782406
+            "nombre": "XiaoKitI2c+E22P.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/XiaoKitI2c%2BE22P.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "bytes": 782518
           }
         },
         "XiaoKitI2c": {
           "R1IG_uf2": {
-            "nombre": "XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta1.R1IG.uf2",
-            "bytes": 1562624
+            "nombre": "XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta2.R1IG.uf2",
+            "bytes": 1563136
           },
           "R1IG_zip": {
-            "nombre": "XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta1.R1IG.zip",
-            "bytes": 782377
+            "nombre": "XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta2.R1IG.zip",
+            "bytes": 782490
           },
           "R2IG_uf2": {
-            "nombre": "XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta1.R2IG.uf2",
-            "bytes": 1562624
+            "nombre": "XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta2.R2IG.uf2",
+            "bytes": 1563136
           },
           "R2IG_zip": {
-            "nombre": "XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta1.R2IG.zip",
-            "bytes": 782394
+            "nombre": "XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/XiaoKitI2c.NavaTastic.2.8.3.V6.1.beta2.R2IG.zip",
+            "bytes": 782506
           }
         }
       },
       "esp32": {
         "HeltecV3": {
           "R1IG_APP": {
-            "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R1IG.APP.bin",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R1IG.APP.bin",
-            "bytes": 2418288
+            "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta2.R1IG.APP.bin",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/HeltecV3.NavaTastic.2.8.3.V6.1.beta2.R1IG.APP.bin",
+            "bytes": 2418672
           },
           "R1IG_FACTORY": {
-            "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R1IG.FACTORY.bin",
-            "url": "firmware/HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R1IG.FACTORY.bin",
-            "bytes": 2483824
+            "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta2.R1IG.FACTORY.bin",
+            "url": "firmware/HeltecV3.NavaTastic.2.8.3.V6.1.beta2.R1IG.FACTORY.bin",
+            "bytes": 2484208
           },
           "R2IG_APP": {
-            "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R2IG.APP.bin",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R2IG.APP.bin",
-            "bytes": 2418288
+            "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta2.R2IG.APP.bin",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/HeltecV3.NavaTastic.2.8.3.V6.1.beta2.R2IG.APP.bin",
+            "bytes": 2418672
           },
           "R2IG_FACTORY": {
-            "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R2IG.FACTORY.bin",
-            "url": "firmware/HeltecV3.NavaTastic.2.8.3.V6.1.beta1.R2IG.FACTORY.bin",
-            "bytes": 2483824
+            "nombre": "HeltecV3.NavaTastic.2.8.3.V6.1.beta2.R2IG.FACTORY.bin",
+            "url": "firmware/HeltecV3.NavaTastic.2.8.3.V6.1.beta2.R2IG.FACTORY.bin",
+            "bytes": 2484208
           }
         },
         "HeltecV4": {
           "R1IG_APP": {
-            "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R1IG.APP.bin",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R1IG.APP.bin",
-            "bytes": 2438112
+            "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta2.R1IG.APP.bin",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/HeltecV4.NavaTastic.2.8.3.V6.1.beta2.R1IG.APP.bin",
+            "bytes": 2438672
           },
           "R1IG_FACTORY": {
-            "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R1IG.FACTORY.bin",
-            "url": "firmware/HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R1IG.FACTORY.bin",
-            "bytes": 2503648
+            "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta2.R1IG.FACTORY.bin",
+            "url": "firmware/HeltecV4.NavaTastic.2.8.3.V6.1.beta2.R1IG.FACTORY.bin",
+            "bytes": 2504208
           },
           "R2IG_APP": {
-            "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R2IG.APP.bin",
-            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta1/HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R2IG.APP.bin",
-            "bytes": 2438128
+            "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta2.R2IG.APP.bin",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-beta2/HeltecV4.NavaTastic.2.8.3.V6.1.beta2.R2IG.APP.bin",
+            "bytes": 2438672
           },
           "R2IG_FACTORY": {
-            "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R2IG.FACTORY.bin",
-            "url": "firmware/HeltecV4.NavaTastic.2.8.3.V6.1.beta1.R2IG.FACTORY.bin",
-            "bytes": 2503664
+            "nombre": "HeltecV4.NavaTastic.2.8.3.V6.1.beta2.R2IG.FACTORY.bin",
+            "url": "firmware/HeltecV4.NavaTastic.2.8.3.V6.1.beta2.R2IG.FACTORY.bin",
+            "bytes": 2504208
           }
         }
       }

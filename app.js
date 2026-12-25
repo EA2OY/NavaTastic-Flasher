@@ -52,7 +52,7 @@ function bonito(nombre) {
   return nombre.replace(/^HeltecV(\d)$/, 'Heltec V$1').replace(/\+/g, ' + ');
 }
 
-// La versión elegida (V5.3.1 sobre 2.7.26, V6.1 sobre 2.8.3...) manda sobre qué placas hay.
+// La versión elegida (V5.3.1 sobre 2.7.26, V6.2 sobre 2.8.4...) manda sobre qué placas hay.
 function versionActual() {
   if (indice.versiones) {
     const id = $('version').value || indice.porDefecto || Object.keys(indice.versiones)[0];

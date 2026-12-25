@@ -69,6 +69,7 @@ fieldset { margin: 14px 0 0; padding: 10px 12px; border: 1px solid var(--borde);
 legend { padding: 0 6px; color: var(--suave); font-size: 14px; }
 .opcion { display: flex; gap: 10px; align-items: flex-start; margin: 8px 0; color: var(--texto); font-size: 15px; }
 .opcion input { margin-top: 3px; }
+.opcion:has(input:disabled) { opacity: .45; }
 
 .detalle { margin: 12px 0 0; color: var(--suave); font-size: 14px; word-break: break-word; }
 

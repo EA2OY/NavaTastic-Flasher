@@ -379,6 +379,576 @@
           }
         }
       }
+    },
+    "v61exp": {
+      "id": "v61exp",
+      "nombre": "NavaTastic V6.1 para 39 placas más",
+      "base": "Meshtastic 2.8.3",
+      "estado": "Experimental",
+      "estable": false,
+      "aviso": "Nadie ha probado estos firmwares en una placa real: puede que alguno no arranque. No los pongas en un repetidor que vaya a quedarse en el monte. Dormir y despertar por batería viene apagado. Elige exactamente tu modelo y ten a mano el firmware oficial por si hay que volver atrás.",
+      "release": "https://github.com/EA2OY/NavaTasticV6/releases/tag/v6.1-experimental1",
+      "fecha": "2026-12-25",
+      "nrf52": {
+        "Canary One": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Canary.One.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Canary.One.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1560576
+          },
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.Canary.One.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Canary.One.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1560576
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Canary.One.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Canary.One.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 781266
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.Canary.One.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Canary.One.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 781281
+          }
+        },
+        "GAT562 Mesh Trial Tracker": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.GAT562.Mesh.Trial.Tracker.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.GAT562.Mesh.Trial.Tracker.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1564672
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.GAT562.Mesh.Trial.Tracker.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.GAT562.Mesh.Trial.Tracker.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 783370
+          }
+        },
+        "Heltec Mesh Node T096": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Node.T096.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Node.T096.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1596928
+          },
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Node.T096.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Node.T096.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1596928
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Node.T096.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Node.T096.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 799410
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Node.T096.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Node.T096.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 799426
+          }
+        },
+        "Heltec Mesh Node T1": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Node.T1.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Node.T1.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1590272
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Node.T1.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Node.T1.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 796078
+          }
+        },
+        "Heltec Mesh Pocket 10000": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Pocket.10000.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Pocket.10000.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1498112
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Pocket.10000.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Pocket.10000.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 750156
+          }
+        },
+        "Heltec Mesh Pocket 5000": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Pocket.5000.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Pocket.5000.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1498112
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Heltec.Mesh.Pocket.5000.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.Mesh.Pocket.5000.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 750149
+          }
+        },
+        "Heltec MeshTower V2": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Heltec.MeshTower.V2.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.MeshTower.V2.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1565696
+          },
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.Heltec.MeshTower.V2.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.MeshTower.V2.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1565696
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Heltec.MeshTower.V2.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.MeshTower.V2.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 783907
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.Heltec.MeshTower.V2.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.MeshTower.V2.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 783923
+          }
+        },
+        "Heltec RC52": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Heltec.RC52.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.RC52.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1603584
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Heltec.RC52.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Heltec.RC52.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 802638
+          }
+        },
+        "LILYGO T-Echo": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1587712
+          },
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1587712
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 794696
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 794712
+          }
+        },
+        "LILYGO T-Echo Card": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.Card.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.Card.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1548800
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.Card.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.Card.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 775390
+          }
+        },
+        "LILYGO T-Echo Lite": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.Lite.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.Lite.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1579008
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.Lite.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.Lite.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 790518
+          }
+        },
+        "LILYGO T-Echo Plus": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.Plus.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.Plus.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1585664
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Echo.Plus.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Echo.Plus.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 793790
+          }
+        },
+        "LILYGO T-Impulse Plus": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Impulse.Plus.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Impulse.Plus.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1545728
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.LILYGO.T-Impulse.Plus.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.LILYGO.T-Impulse.Plus.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 773816
+          }
+        },
+        "MeshLink": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.MeshLink.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.MeshLink.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1560064
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.MeshLink.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.MeshLink.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 780899
+          }
+        },
+        "Meshtiny": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Meshtiny.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Meshtiny.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1479680
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Meshtiny.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Meshtiny.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 740699
+          }
+        },
+        "MiniMesh Lite": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.MiniMesh.Lite.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.MiniMesh.Lite.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1573888
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.MiniMesh.Lite.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.MiniMesh.Lite.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 787818
+          }
+        },
+        "monteOps HW1": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.monteOps.HW1.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.monteOps.HW1.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1600000
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.monteOps.HW1.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.monteOps.HW1.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 800943
+          }
+        },
+        "muzi BASE": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.muzi.BASE.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.muzi.BASE.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1603584
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.muzi.BASE.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.muzi.BASE.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 802738
+          }
+        },
+        "muzi R1 Neo": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.muzi.R1.Neo.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.muzi.R1.Neo.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1257984
+          },
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.muzi.R1.Neo.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.muzi.R1.Neo.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1257984
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.muzi.R1.Neo.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.muzi.R1.Neo.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 630000
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.muzi.R1.Neo.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.muzi.R1.Neo.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 630000
+          }
+        },
+        "Nano G2 Ultra": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Nano.G2.Ultra.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Nano.G2.Ultra.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1565696
+          },
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.Nano.G2.Ultra.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Nano.G2.Ultra.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1565696
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Nano.G2.Ultra.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Nano.G2.Ultra.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 783890
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.Nano.G2.Ultra.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Nano.G2.Ultra.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 783906
+          }
+        },
+        "Nodara": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Nodara.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Nodara.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1597952
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Nodara.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Nodara.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 799872
+          }
+        },
+        "NomadStar Meteor Pro": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.NomadStar.Meteor.Pro.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.NomadStar.Meteor.Pro.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1567232
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.NomadStar.Meteor.Pro.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.NomadStar.Meteor.Pro.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 784676
+          }
+        },
+        "RAK 4631 E-Ink": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.4631.E-Ink.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.4631.E-Ink.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1592320
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.4631.E-Ink.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.4631.E-Ink.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 797012
+          }
+        },
+        "RAK 4631 Ethernet GW": {
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.4631.Ethernet.GW.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.4631.Ethernet.GW.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1290240
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.4631.Ethernet.GW.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.4631.Ethernet.GW.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 646036
+          }
+        },
+        "RAK WisBlock 4631": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.WisBlock.4631.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisBlock.4631.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1578496
+          },
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.WisBlock.4631.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisBlock.4631.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1578496
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.WisBlock.4631.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisBlock.4631.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 790245
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.WisBlock.4631.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisBlock.4631.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 790262
+          }
+        },
+        "RAK WisMesh Pocket V3": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Pocket.V3.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Pocket.V3.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1579008
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Pocket.V3.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Pocket.V3.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 790520
+          }
+        },
+        "RAK WisMesh Pod": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Pod.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Pod.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1233408
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Pod.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Pod.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 617550
+          }
+        },
+        "RAK WisMesh Repeater Mini V2": {
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Repeater.Mini.V2.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Repeater.Mini.V2.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1579008
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Repeater.Mini.V2.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Repeater.Mini.V2.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 790513
+          }
+        },
+        "RAK WisMesh Repeater Mini V2 HP": {
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Repeater.Mini.V2.HP.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Repeater.Mini.V2.HP.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1489408
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Repeater.Mini.V2.HP.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Repeater.Mini.V2.HP.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 745692
+          }
+        },
+        "RAK WisMesh Repeater SensorHub": {
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Repeater.SensorHub.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Repeater.SensorHub.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1594368
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Repeater.SensorHub.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Repeater.SensorHub.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 798097
+          }
+        },
+        "RAK WisMesh Tag": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Tag.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Tag.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1256448
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Tag.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Tag.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 629080
+          }
+        },
+        "RAK WisMesh Tap": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Tap.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Tap.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1592832
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK.WisMesh.Tap.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK.WisMesh.Tap.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 797304
+          }
+        },
+        "RAK2560 WisMesh Repeater": {
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK2560.WisMesh.Repeater.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK2560.WisMesh.Repeater.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1574912
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK2560.WisMesh.Repeater.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK2560.WisMesh.Repeater.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 788406
+          }
+        },
+        "RAK3401 1W": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK3401.1W.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK3401.1W.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1573888
+          },
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.RAK3401.1W.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK3401.1W.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1573888
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK3401.1W.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK3401.1W.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 787890
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.RAK3401.1W.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.RAK3401.1W.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 787906
+          }
+        },
+        "Seeed SenseCAP T1000-E": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Seeed.SenseCAP.T1000-E.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.SenseCAP.T1000-E.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1146368
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Seeed.SenseCAP.T1000-E.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.SenseCAP.T1000-E.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 574142
+          }
+        },
+        "Seeed Wio Tracker L1": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Seeed.Wio.Tracker.L1.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.Wio.Tracker.L1.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1570304
+          },
+          "R2IG_uf2": {
+            "nombre": "EXPERIMENTAL.Seeed.Wio.Tracker.L1.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.Wio.Tracker.L1.NavaTastic.2.8.3.V6.1.R2IG.uf2",
+            "bytes": 1570304
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Seeed.Wio.Tracker.L1.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.Wio.Tracker.L1.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 786147
+          },
+          "R2IG_zip": {
+            "nombre": "EXPERIMENTAL.Seeed.Wio.Tracker.L1.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.Wio.Tracker.L1.NavaTastic.2.8.3.V6.1.R2IG.zip",
+            "bytes": 786164
+          }
+        },
+        "Seeed Wio Tracker L1 E-Ink": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Seeed.Wio.Tracker.L1.E-Ink.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.Wio.Tracker.L1.E-Ink.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1587712
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Seeed.Wio.Tracker.L1.E-Ink.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.Wio.Tracker.L1.E-Ink.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 794898
+          }
+        },
+        "Seeed Wio Tracker L1 Pro 1W": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.Seeed.Wio.Tracker.L1.Pro.1W.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.Wio.Tracker.L1.Pro.1W.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1570816
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.Seeed.Wio.Tracker.L1.Pro.1W.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.Seeed.Wio.Tracker.L1.Pro.1W.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 786478
+          }
+        },
+        "TWC Mesh V4": {
+          "R1IG_uf2": {
+            "nombre": "EXPERIMENTAL.TWC.Mesh.V4.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.TWC.Mesh.V4.NavaTastic.2.8.3.V6.1.R1IG.uf2",
+            "bytes": 1569792
+          },
+          "R1IG_zip": {
+            "nombre": "EXPERIMENTAL.TWC.Mesh.V4.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "url": "https://github.com/EA2OY/NavaTasticV6/releases/download/v6.1-experimental1/EXPERIMENTAL.TWC.Mesh.V4.NavaTastic.2.8.3.V6.1.R1IG.zip",
+            "bytes": 785854
+          }
+        }
+      }
     }
   },
   "porDefecto": "v531"

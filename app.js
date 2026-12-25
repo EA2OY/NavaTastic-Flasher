@@ -111,7 +111,20 @@ function seleccion() {
   return { familia, placa, rama, principal, extra, version: v };
 }
 
+// Hay placas con una sola rama: la que falta no se puede elegir.
+function ajustarRamas() {
+  const [familia, placa] = ($('placa').value || '').split(':');
+  const tabla = (versionActual()[familia] || {})[placa] || {};
+  const radios = [...document.querySelectorAll('input[name=rama]')];
+  const sufijo = familia === 'nrf52' ? '_uf2' : '_FACTORY';
+  for (const r of radios) r.disabled = !tabla[r.value + sufijo];
+  const elegida = radios.find((r) => r.checked);
+  const libre = radios.find((r) => !r.disabled);
+  if (libre && (!elegida || elegida.disabled)) libre.checked = true;
+}
+
 function actualizarDetalle() {
+  ajustarRamas();
   $('error').hidden = true;
   $('progreso').hidden = true;
   $('resultado').textContent = 'Cuando termine te diré aquí qué hacer. Normalmente nada: el nodo arranca solo.';

@@ -196,7 +196,7 @@
       "base": "Meshtastic 2.8.4",
       "estado": "Beta",
       "estable": false,
-      "aviso": "Sin probar en una placa real, y el arreglo de dormir y despertar todavía no está confirmado en banco. No la pongas en un repetidor que vaya a quedarse en el monte. Tras actualizar, manda al nodo un mensaje directo (por ejemplo /nava ping) para que vuelva a aceptar tus comandos por canal. Las Heltec V3 y V4 no despiertan solas al recargarse la batería.",
+      "aviso": "Duerme y despierta bien en placa real en Faketec, Promicro + E22P y Xiao Kit (i2c y E22P); Seed Solar, T114 y Heltec V3 y V4 están sin probar. Para un repetidor que vaya a quedarse en el monte, mejor la V5.3.1. Tras actualizar, manda al nodo un mensaje directo (por ejemplo /nava ping) para que vuelva a aceptar tus comandos por canal. Las Heltec V3 y V4 no despiertan solas al recargarse la batería.",
       "release": "https://github.com/EA2OY/NavaTasticV6/releases/tag/v6.2-beta1",
       "fecha": "2026-12-25",
       "nrf52": {
